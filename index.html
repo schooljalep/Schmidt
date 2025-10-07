@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mrs. Schmidt — Spanish Teacher</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root{
+      --bg:#1a1b0f; /* warm deep olive */
+      --panel:#161707;
+      --royal:#7b1113; /* regal red */
+      --gold:#d4af37; /* golden accent */
+      --muted:#e8e4d1;
+      --accent: rgba(212,175,55,0.08);
+      --radius:16px;
+      --max:1000px;
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0;
+      font-family: 'Lato', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+      background: linear-gradient(180deg,var(--bg) 0%, #111104 100%);
+      color:var(--muted);
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.5;
+      padding:40px 20px;
+    }
+
+    .container{
+      max-width:var(--max);
+      margin:0 auto;
+    }
+
+    header.card{
+      display:flex;
+      align-items:center;
+      gap:24px;
+      padding:28px;
+      border-radius:var(--radius);
+      background: linear-gradient(135deg, rgba(123,17,19,0.15), rgba(0,0,0,0.3));
+      box-shadow: 0 6px 30px rgba(3,4,10,0.6);
+      border:1px solid rgba(255,255,255,0.03);
+      margin-bottom:28px;
+    }
+
+    .avatar{
+      width:112px;
+      height:112px;
+      border-radius:14px;
+      overflow:hidden;
+      flex-shrink:0;
+      display:grid;
+      place-items:center;
+      background:linear-gradient(180deg,var(--royal), #3b0f10);
+      border: 3px solid rgba(212,175,55,0.12);
+    }
+
+    .avatar h1{
+      margin:0;
+      color:var(--gold);
+      font-family:'Playfair Display', serif;
+      font-size:36px;
+      letter-spacing:1px;
+    }
+
+    .head-info{
+      flex:1;
+    }
+
+    .name{
+      font-family:'Playfair Display', serif;
+      font-size:28px;
+      color:#fff;
+      margin:0 0 6px 0;
+    }
+    .role{
+      margin:0;
+      color:var(--muted);
+      font-weight:400;
+    }
+
+    nav.toplinks{
+      margin-left:auto;
+    }
+    nav.toplinks a{
+      color:var(--muted);
+      text-decoration:none;
+      margin-left:16px;
+      font-weight:600;
+      font-size:14px;
+      padding:8px 12px;
+      border-radius:10px;
+    }
+    nav.toplinks a:hover{background:var(--accent); color:var(--gold)}
+
+    .grid{
+      display:grid;
+      grid-template-columns: 1fr 360px;
+      gap:24px;
+    }
+
+    main.card, aside.card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(10,10,18,0.2));
+      padding:24px;
+      border-radius:var(--radius);
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    h2{font-family:'Playfair Display',serif;color:#fff;margin-top:0}
+
+    .about p{color:var(--muted);margin-top:8px}
+
+    .quote{
+      margin:18px 0;
+      padding:14px 18px;
+      border-left:4px solid var(--gold);
+      background: rgba(212,175,55,0.03);
+      color:#f5f0e8;
+      font-style:italic;
+      border-radius:8px;
+    }
+
+    .classes ul{list-style:none;padding:0;margin:0}
+    .classes li{
+      padding:12px 10px;
+      border-radius:10px;
+      margin-bottom:10px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.01), rgba(0,0,0,0.15));
+      border:1px solid rgba(255,255,255,0.02);
+    }
+
+    .resources a{display:block;text-decoration:none;padding:10px;border-radius:8px;margin-bottom:8px}
+
+    footer{
+      margin-top:26px;
+      text-align:center;
+      color:rgba(191,195,214,0.6);
+      font-size:13px;
+    }
+
+    .contact-btn{
+      display:inline-block;
+      margin-top:12px;
+      padding:10px 14px;
+      border-radius:10px;
+      background:linear-gradient(90deg,var(--gold), #e6c668);
+      color:#0b0b0b;
+      font-weight:700;
+      text-decoration:none;
+    }
+
+    @media (max-width:900px){
+      .grid{grid-template-columns:1fr}
+      nav.toplinks{display:none}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header class="card" role="banner" aria-label="Mrs. Schmidt header">
+      <div class="avatar" aria-hidden="true">
+        <h1>MS</h1>
+      </div>
+
+      <div class="head-info">
+        <p class="name">Mrs. Schmidt</p>
+        <p class="role">Spanish Teacher • Language, Culture & Communication</p>
+        <p style="margin-top:8px;color:var(--muted);font-size:14px">Inspiring students to speak confidently and appreciate the beauty of the Spanish-speaking world.</p>
+        <div style="margin-top:12px">
+          <a class="contact-btn" href="mailto:mrs.schmidt@example.com?subject=Hola%20Mrs.%20Schmidt">Email Mrs. Schmidt</a>
+        </div>
+      </div>
+
+      <nav class="toplinks" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#classes">Classes</a>
+        <a href="#resources">Resources</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <div class="grid">
+      <main class="card" role="main">
+
+        <section id="about" class="about">
+          <h2>About</h2>
+          <p>Mrs. Schmidt is a passionate Spanish educator dedicated to helping students connect with language and culture. Her classes immerse students in conversation, music, literature, and traditions from across the Spanish-speaking world.</p>
+
+          <div class="quote">“El idioma es el mapa de una cultura. Te enseña de dónde viene su gente y adónde va.”</div>
+
+          <h3 style="color:var(--muted);font-family:'Playfair Display',serif">Teaching Philosophy</h3>
+          <p>Language learning is about connection. Mrs. Schmidt believes in active learning through dialogue, collaboration, and curiosity. Her lessons blend grammar foundations with cultural exploration.</p>
+        </section>
+
+        <section id="classes" class="classes" style="margin-top:18px">
+          <h2>Classes & Programs</h2>
+          <ul>
+            <li>
+              <strong>Spanish I — Introduction to Spanish</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Vocabulary, pronunciation, and cultural basics through interactive lessons.</div>
+            </li>
+            <li>
+              <strong>Spanish II — Expanding Communication</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Intermediate conversation skills, grammar refinement, and storytelling in Spanish.</div>
+            </li>
+            <li>
+              <strong>Spanish Culture & Film</strong>
+              <div style="color:var(--muted);font-size:13px;margin-top:6px">Exploring history, art, and cinema from Spain and Latin America.</div>
+            </li>
+          </ul>
+        </section>
+
+        <section id="resources" class="resources" style="margin-top:18px">
+          <h2>Resources</h2>
+          <a href="#">📄 Course Syllabi (download)</a>
+          <a href="#">📚 Vocabulary & Grammar Guides</a>
+          <a href="#">🎧 Spanish Music & Podcasts</a>
+        </section>
+
+      </main>
+
+      <aside class="card" role="complementary">
+        <h2>Quick Info</h2>
+        <p style="color:var(--muted);font-size:14px;margin-bottom:14px">Location: Room 108 — Schedule by semester. Office hours: Mon & Wed 3:00–4:00 PM (or by appointment).</p>
+
+        <h3 style="margin-top:8px">Contact</h3>
+        <p style="margin:6px 0;color:var(--muted);font-size:14px">Email: <a href="mailto:mrs.schmidt@example.com">mrs.schmidt@example.com</a></p>
+        <p style="margin:6px 0;color:var(--muted);font-size:14px">Phone: (555) 555-0145</p>
+
+        <h3 style="margin-top:12px">Office Hours</h3>
+        <p style="margin:6px 0;color:var(--muted);font-size:14px">Mondays & Wednesdays • 3:00–4:00 PM</p>
+
+        <div style="height:12px"></div>
+        <h3 style="margin-top:12px">Announcements</h3>
+        <p style="font-size:14px;color:var(--muted);">¡No hay anuncios en este momento!</p>
+
+      </aside>
+    </div>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Mrs. Schmidt • Spanish Department</p>
+      <p style="font-size:12px;color:rgba(191,195,214,0.45)">Replace placeholder email/phone with real details before sharing.</p>
+    </footer>
+
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
